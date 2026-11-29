@@ -1,5 +1,5 @@
 {
- "updated": 1795980041191,
+ "updated": 1795980351806,
  "season": 2026,
  "teams": [
   {
@@ -738,7 +738,7 @@
    "away": "ESP",
    "start": 1795960800000,
    "hs": 1,
-   "as": 0,
+   "as": 1,
    "status": "live",
    "stage": "Final",
    "stage_es": "Final",
@@ -774,9 +774,15 @@
      "p2": [
       "Carlos Alcaraz"
      ],
-     "s1": [],
-     "s2": [],
-     "winner": null
+     "s1": [
+      2,
+      6
+     ],
+     "s2": [
+      6,
+      7
+     ],
+     "winner": 2
     },
     {
      "label": "Doubles",
