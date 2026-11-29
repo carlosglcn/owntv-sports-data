@@ -1,5 +1,5 @@
 {
- "updated": 1795989419527,
+ "updated": 1795989721020,
  "season": 2026,
  "teams": [
   {
@@ -737,9 +737,9 @@
    "home": "ITA",
    "away": "ESP",
    "start": 1795960800000,
-   "hs": 1,
+   "hs": 2,
    "as": 1,
-   "status": "live",
+   "status": "final",
    "stage": "Final",
    "stage_es": "Final",
    "venue": "SuperTennis Arena, Bologna",
@@ -796,12 +796,14 @@
       "Marcel Granollers"
      ],
      "s1": [
-      6
+      6,
+      7
      ],
      "s2": [
-      2
+      2,
+      5
      ],
-     "winner": null
+     "winner": 1
     }
    ]
   }
