@@ -1,5 +1,5 @@
 {
- "updated": 1795985792018,
+ "updated": 1795986093604,
  "season": 2026,
  "teams": [
   {
@@ -795,8 +795,12 @@
       "Carlos Alcaraz",
       "Marcel Granollers"
      ],
-     "s1": [],
-     "s2": [],
+     "s1": [
+      6
+     ],
+     "s2": [
+      2
+     ],
      "winner": null
     }
    ]
